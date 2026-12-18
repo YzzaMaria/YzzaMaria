@@ -6,7 +6,7 @@
   <img src="https://raw.githubusercontent.com/YzzaMaria/YzzaMaria/main/matrix.jpg" width="98%" />
   
   <!-- Animated pixel avatar (would be GIF in practice) -->
-  <img src="./futaba.png.png" alt="futaba.png" width="200"/>
+  <img src="./futaba.png.png" alt="futaba.png" width="120"/>
 </div>
 
 <h1 align="center">👋 Hi, I'm YzzaMaria (Yza)</h1>
