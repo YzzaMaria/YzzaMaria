@@ -6,7 +6,7 @@
   <img src="https://raw.githubusercontent.com/YzzaMaria/YzzaMaria/main/matrix.jpg" width="98%" />
   
   <!-- Animated pixel avatar (would be GIF in practice) -->
-  <img src="./ezgif.com-apng-maker (1)" alt="ezgif.com-apng-maker (1)" width="120" style="border-radius:50%;margin:-60px 0 20px;border:3px solid #00ff00;box-shadow:0 0 15px #00ff00"/>
+  <img src="./ezgif.com-apng-maker (1)" alt="ezgif.com-apng-maker (1)" width="200"/>
 </div>
 
 <h1 align="center">👋 Hi, I'm YzzaMaria (Yza)</h1>
